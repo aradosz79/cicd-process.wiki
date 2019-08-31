@@ -14,3 +14,7 @@
 
 - [Docker - Wprowadzenie](https://medium.com/@artur_87325/ciągłe-dostarczanie-docker-87d52781081d)
 - [Docker - Rejestr i Stos Usług](https://medium.com/@artur_87325/ciągłe-dostarczanie-rejestr-i-stosy-docker-c424310dba8f)
+
+## Monitorowanie
+
+- [Monitorowanie zdrowia aplikacji](https://medium.com/@artur_87325/ciągłe-dostarczanie-sprawdzanie-zdrowia-aplikacji-939af5890b8c)
